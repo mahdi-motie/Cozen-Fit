@@ -388,7 +388,9 @@
 
 
 
-
+body {
+  background-color: #2c99d6 !important;
+}
 
 
 
@@ -475,7 +477,7 @@
 
 }
 
-/* the 100px gap from the 1919px block was still applying on tablets/phones */
+
 @media (max-width: 1200px) {
   .leftSide .titles {
     gap: 50px;
