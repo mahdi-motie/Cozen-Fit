@@ -98,3 +98,10 @@ color: #DDD0C8;
     margin-top: 0;
   }
 }
+
+/* ---------- large screens (> 1920px): keep the content from stretching ---------- */
+@media (min-width: 1921px) {
+  .mainSlider {
+    max-width: 1920px;
+  }
+}

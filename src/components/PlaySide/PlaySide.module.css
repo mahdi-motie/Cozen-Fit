@@ -388,9 +388,7 @@
 
 
 
-body {
-  background-color: #2c99d6 !important;
-}
+
 
 
 
@@ -477,7 +475,7 @@ body {
 
 }
 
-
+/* the 100px gap from the 1919px block was still applying on tablets/phones */
 @media (max-width: 1200px) {
   .leftSide .titles {
     gap: 50px;
@@ -514,5 +512,13 @@ body {
     text-align: center;
     border-width: 2px;
     border-radius: clamp(18px, 3vw, 25px);
+  }
+}
+
+/* ---------- large screens (> 1920px): keep the content centred ---------- */
+@media (min-width: 1921px) {
+  .PlaySide {
+    padding-left: max(80px, calc((100% - 1760px) / 2));
+    padding-right: max(80px, calc((100% - 1760px) / 2));
   }
 }

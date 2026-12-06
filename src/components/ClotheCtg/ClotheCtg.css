@@ -33,3 +33,13 @@
     font-size: 32px;
   }
 }
+
+/* ---------- large screens (> 1920px): scale the banner with the screen ---------- */
+@media (min-width: 1921px) {
+  .mainTitle {
+    height: 8.33vw;
+  }
+  .mainTitle span {
+    font-size: 3.125vw;
+  }
+}

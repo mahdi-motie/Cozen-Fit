@@ -5,11 +5,13 @@
     list-style: none;
     text-decoration: none;
 }
-
+body {
+  background-color: #2c99d6 !important;
+}
 html,
 body {
     max-width: 100%;
-    overflow-x: clip; 
+    overflow-x: clip; /* never allow sideways scrolling on small screens */
 }
 img {
     max-width: 100%;

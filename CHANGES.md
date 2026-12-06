@@ -7,3 +7,4 @@
 - settings.css: no sideways scrolling, images never wider than their container.
 - App.jsx: router basename taken from Vite's base; removed a broken `framer-motion/client` import.
 - .github/workflows/deploy.yml: GitHub Pages deploy (Settings -> Pages -> Source: GitHub Actions).
+- Screens wider than 1920px: slider, PlaySide, LastRelease and footer content is capped and centred; the banner scales with the screen.

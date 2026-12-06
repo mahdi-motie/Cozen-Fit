@@ -114,3 +114,14 @@
     font-size: 20px;
   }
 }
+
+/* ---------- large screens (> 1920px): keep the content centred ---------- */
+@media (min-width: 1921px) {
+  .LastRelease .topTitle {
+    font-size: 77px;
+    margin-left: calc((100% - min(90%, 1900px)) / 2);
+  }
+  .mySwiper {
+    max-width: 1900px;
+  }
+}
