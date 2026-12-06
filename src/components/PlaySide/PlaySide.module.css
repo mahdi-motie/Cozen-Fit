@@ -475,31 +475,42 @@
 
 }
 
-@media (max-width: 390px) {
+/* the 100px gap from the 1919px block was still applying on tablets/phones */
+@media (max-width: 1200px) {
+  .leftSide .titles {
+    gap: 50px;
+  }
+}
+
+/* ---------- tablets and phones (<= 888px): fluid sizing ---------- */
+@media (max-width: 888px) {
+  .leftSide .titles {
+    gap: clamp(20px, 5vw, 40px);
+  }
   .PlaySide {
-    padding: 40px 20px;
+    padding: clamp(32px, 8vw, 80px) clamp(16px, 6vw, 80px);
   }
   .titles .topOne {
-    font-size: 13px;
-    border-width: 3px;
-    padding: 4px 12px;
+    font-size: clamp(12px, 2.6vw, 19px);
+    border-width: clamp(3px, 0.8vw, 4px);
+    padding: 4px clamp(10px, 2.4vw, 15px);
   }
   .titles .mainOne {
-    font-size: clamp(24px, 8vw, 34px);
-    filter: drop-shadow(5px 3px 0px black);
+    font-size: clamp(24px, 8.4vw, 70px);
+    filter: drop-shadow(clamp(4px, 1.2vw, 10px) clamp(2px, 0.8vw, 6px) 0px black);
   }
   .titles .descriptionOne {
-    font-size: 17px;
+    font-size: clamp(16px, 3.6vw, 30px);
   }
   .titles .buttonOnes {
-    width: 100%;
-    gap: 20px;
+    width: min(100%, 520px);
+    gap: clamp(18px, 5vw, 50px);
   }
   .buttonOnes a {
-    padding: 14px 16px;
-    font-size: 13px;
+    padding: clamp(12px, 3vw, 18px) 16px;
+    font-size: clamp(12px, 3vw, 16px);
     text-align: center;
     border-width: 2px;
-    border-radius: 20px;
+    border-radius: clamp(18px, 3vw, 25px);
   }
 }

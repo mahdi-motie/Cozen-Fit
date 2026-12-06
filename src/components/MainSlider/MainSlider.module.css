@@ -91,3 +91,10 @@ color: #DDD0C8;
     height: 40px;
   }
 }
+
+/* the top nav is hidden on phones, so the 80px offset is not needed */
+@media (max-width: 750px) {
+  .mainSide {
+    margin-top: 0;
+  }
+}

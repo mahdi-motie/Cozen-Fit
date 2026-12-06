@@ -23,6 +23,7 @@
   src: url(../../assets/fonts/MonumentExtended_Ultrabold-s.p.0eok~dcoowmeg.otf);
 }
 
+/* ---------- small phones (<= 390px) ---------- */
 @media (max-width: 390px) {
   .mainTitle {
     height: 100px;

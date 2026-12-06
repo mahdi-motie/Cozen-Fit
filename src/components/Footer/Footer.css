@@ -113,6 +113,7 @@
   }
 }
 
+/* ---------- Phones: 2 columns, bigger tap targets ---------- */
 @media (max-width: 600px) {
   .cz-footer__bottom {
     justify-content: flex-start;
@@ -134,12 +135,14 @@
   }
 }
 
+/* keep the last links clear of the fixed bottom nav bar on phones */
 @media (max-width: 750px) {
   .cz-footer {
     padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px));
   }
 }
 
+/* ---------- small phones (<= 390px) ---------- */
 @media (max-width: 390px) {
   .cz-footer {
     padding-left: 20px;
