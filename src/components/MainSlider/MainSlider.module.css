@@ -1,0 +1,77 @@
+.mainSide {
+  width: 100%;
+  height: fit-content;
+  margin-top: 80px;
+
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+.mainSlider {
+  width: 100%;
+  margin: 0 auto;
+}
+.mySwiper {
+  width: 100%;
+  height: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 20px; */
+}
+
+.SwiperSlide {
+  max-width: 100%;
+  height: 500px;
+  margin-top: 30px;
+  text-align: center;
+  font-size: 18px;
+  background: #24334a;
+  border-radius: 29px;
+  font-family: Farsi;
+  /* box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.08),
+    0 8px 24px rgba(0, 0, 0, 0.12),
+    0 16px 48px rgba(0, 0, 0, 0.08); */
+color: #DDD0C8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.SwiperSlide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.AutoplayProgress {
+  position: absolute;
+  right: 100px;
+  bottom: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: lighter;
+  font-family: Farsi;
+  color: #fff;
+}
+
+.AutoplayProgress svg {
+  --progress: 0;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  stroke-width: 4px;
+  stroke: #fff;
+  fill: none;
+  stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+  stroke-dasharray: 125.6;
+  transform: rotate(-90deg);
+}
