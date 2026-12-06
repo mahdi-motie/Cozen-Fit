@@ -1,6 +1,8 @@
-.PlaySide {
+@media (min-width:1920px) {
+  .PlaySide {
   width: 100%;
-  height: 800px;
+  height: fit-content;
+  padding: 80px;
   display: flex;
   flex-direction: row;
 }
@@ -80,4 +82,395 @@
 .buttonOnes .FindBtn {
   background-color: white;
   color: black;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1919px) {
+  .PlaySide {
+  width: 100%;
+  height: fit-content;
+  padding: 80px;
+  display: flex;
+  flex-direction: row;
+}
+.PlaySide .rightSide {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rightSide img {
+  width: 100%;
+  object-fit: cover;
+  transition: 350ms;
+}
+.PlaySide:hover .rightSide img {
+  filter: drop-shadow(5px 5px 0px rgb(0, 0, 0));
+  scale: 1.05;
+}
+.leftSide {
+  width: 50%;
+  height: 100%;
+}
+.leftSide .titles {
+  height: 100%;
+  width: 100%;
+  /* margin-left: 80px; */
+  display: flex;
+  flex-flow: column wrap;
+  gap: 100px;
+  align-items: start;
+  justify-content: center;
+}
+
+.titles .topOne {
+  font-size: 19px;
+  font-family: koloftt;
+  border: 4px solid black;
+  border-radius: 50px;
+  padding: 4px 15px;
+  background-color: aquamarine;
+}
+.titles .mainOne {
+  font-family: koloftt;
+  font-size: 90px;
+  font-weight: 900;
+  color: white;
+  filter: drop-shadow(10px 6px 0px black);
+}
+.titles .descriptionOne {
+  font-size: 30px;
+  font-weight: lighter;
+}
+.titles .buttonOnes {
+  margin-left: 60px;
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+}
+.buttonOnes a {
+  border: 3px solid black;
+  border-radius: 25px;
+  padding: 15px 25px;
+  box-shadow: 5px 2px 0px black;
+  font-family: koloftt;
+  color: black;
+}
+.buttonOnes a:active {
+  box-shadow: 0px 0px 0px black;
+  translate: 5px 2px;
+}
+.buttonOnes .ShopBtn {
+  color: white;
+  background-color: purple;
+}
+.buttonOnes .FindBtn {
+  background-color: white;
+  color: black;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1500px) {
+  .PlaySide {
+  width: 100%;
+  height: fit-content;
+  padding: 80px;
+  display: flex;
+  flex-direction: row;
+}
+.PlaySide .rightSide {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rightSide img {
+  width: 125%;
+  object-fit: cover;
+  transition: 350ms;
+}
+.PlaySide:hover .rightSide img {
+  filter: drop-shadow(5px 5px 0px rgb(0, 0, 0));
+  scale: 1.05;
+}
+.leftSide {
+  width: 50%;
+  height: 100%;
+}
+.leftSide .titles {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  /* gap: 90px; */
+  align-items: start;
+  justify-content: space-evenly;
+}
+
+.titles .topOne {
+  font-size: 19px;
+  font-family: koloftt;
+  border: 4px solid black;
+  border-radius: 50px;
+  padding: 4px 15px;
+  background-color: aquamarine;
+}
+.titles .mainOne {
+  font-family: koloftt;
+  font-size: 70px;
+  font-weight: 900;
+  color: white;
+  filter: drop-shadow(10px 6px 0px black);
+}
+.titles .descriptionOne {
+  font-size: 30px;
+  font-weight: lighter;
+}
+.titles .buttonOnes {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: start;
+  align-content: start;
+
+}
+.buttonOnes a {
+  border: 3px solid black;
+  border-radius: 25px;
+  padding: 25px 35px;
+  box-shadow: 5px 2px 0px black;
+  font-family: koloftt;
+  color: black;
+}
+.buttonOnes a:active {
+  box-shadow: 0px 0px 0px black;
+  translate: 5px 2px;
+}
+.buttonOnes .ShopBtn {
+  color: white;
+  background-color: purple;
+}
+.buttonOnes .FindBtn {
+  background-color: white;
+  color: black;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1200px) {
+  .PlaySide {
+  width: 100%;
+  height: fit-content;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+}
+.rightSide img {
+  display: none;
+}
+.leftSide {
+  width: 100%;
+  height: 100%;
+}
+.leftSide .titles {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  text-align: center;
+  /* gap: 90px; */
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.titles .topOne {
+  font-size: 19px;
+  font-family: koloftt;
+  border: 4px solid black;
+  border-radius: 50px;
+  padding: 4px 15px;
+  background-color: aquamarine;
+}
+.titles .mainOne {
+  font-family: koloftt;
+  font-size: 70px;
+  font-weight: 900;
+  color: white;
+  filter: drop-shadow(10px 6px 0px black);
+}
+.titles .descriptionOne {
+  font-size: 30px;
+  font-weight: lighter;
+}
+.titles .buttonOnes {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-content: center;
+
+}
+.buttonOnes a {
+  border: 3px solid black;
+  border-radius: 25px;
+  padding: 25px 35px;
+  box-shadow: 5px 2px 0px black;
+  font-family: koloftt;
+  color: black;
+}
+.buttonOnes a:active {
+  box-shadow: 0px 0px 0px black;
+  translate: 5px 2px;
+}
+.buttonOnes .ShopBtn {
+  color: white;
+  background-color: purple;
+}
+.buttonOnes .FindBtn {
+  background-color: white;
+  color: black;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:888px) {
+  .PlaySide {
+  width: 100%;
+  height: fit-content;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+}
+.rightSide img {
+  display: none;
+}
+.leftSide {
+  width: 100%;
+  height: 100%;
+}
+.leftSide .titles {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-flow: column wrap;
+  /* gap: 90px; */
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.titles .topOne {
+  font-size: 19px;
+  font-family: koloftt;
+  border: 4px solid black;
+  border-radius: 50px;
+  padding: 4px 15px;
+  background-color: aquamarine;
+}
+.titles .mainOne {
+  font-family: koloftt;
+  font-size: 70px;
+  font-weight: 900;
+  color: white;
+  filter: drop-shadow(10px 6px 0px black);
+}
+.titles .descriptionOne {
+  font-size: 30px;
+  font-weight: lighter;
+}
+.titles .buttonOnes {
+  width: 80%;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  margin-left: 0;
+  gap: 50px;
+
+}
+.buttonOnes a {
+  border: 3px solid black;
+  border-radius: 25px;
+  width: 100%;
+  /* padding: 25px 35px; */
+  box-shadow: 5px 2px 0px black;
+  font-family: koloftt;
+  color: black;
+}
+.buttonOnes a:active {
+  box-shadow: 0px 0px 0px black;
+  translate: 5px 2px;
+}
+.buttonOnes .ShopBtn {
+  color: white;
+  background-color: purple;
+}
+.buttonOnes .FindBtn {
+  background-color: white;
+  color: black;
+}
+
 }
