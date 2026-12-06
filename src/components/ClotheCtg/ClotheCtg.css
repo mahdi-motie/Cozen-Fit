@@ -22,3 +22,13 @@
   font-family: koloftt;
   src: url(../../assets/fonts/MonumentExtended_Ultrabold-s.p.0eok~dcoowmeg.otf);
 }
+
+@media (max-width: 390px) {
+  .mainTitle {
+    height: 100px;
+    margin-top: 60px;
+  }
+  .mainTitle span {
+    font-size: 32px;
+  }
+}

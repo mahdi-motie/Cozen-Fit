@@ -5,6 +5,7 @@ import "swiper/css";
 
 import imgBack from "../../assets/images/شکل گل_مانند لیمویی پاستلی copy.png";
 import imgFront1 from "../../assets/images/تی_شرت گوتیک رز و زنجیر.png";
+import { Pagination } from "swiper/modules";
 
 const LastRelease2 = () => {
   return (
@@ -15,9 +16,30 @@ const LastRelease2 = () => {
         </div> */}
         <div className={style.showCase}>
           <Swiper
+            slidesPerView={1}
+            spaceBetween={20}
+            pagination={{
+              clickable: true,
+            }}
+            breakpoints={{
+              750: {
+                slidesPerView: 2,
+                spaceBetween: 20,
+              },
+              1000: {
+                slidesPerView: 3,
+                spaceBetween: 20,
+              },
+              1930: {
+                slidesPerView: 4,
+                spaceBetween: 40,
+              },
+              2575: {
+                slidesPerView: 5,
+                spaceBetween: 50,
+              },
+            }}
             className={style.mySwiper}
-            slidesPerView={3.2}
-            spaceBetween={30}
           >
             <SwiperSlide className={style.SwiperSlide}>
               <a href="" className={style.latestCard}>

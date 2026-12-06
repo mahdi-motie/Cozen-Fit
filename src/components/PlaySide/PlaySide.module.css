@@ -474,3 +474,32 @@
 }
 
 }
+
+@media (max-width: 390px) {
+  .PlaySide {
+    padding: 40px 20px;
+  }
+  .titles .topOne {
+    font-size: 13px;
+    border-width: 3px;
+    padding: 4px 12px;
+  }
+  .titles .mainOne {
+    font-size: clamp(24px, 8vw, 34px);
+    filter: drop-shadow(5px 3px 0px black);
+  }
+  .titles .descriptionOne {
+    font-size: 17px;
+  }
+  .titles .buttonOnes {
+    width: 100%;
+    gap: 20px;
+  }
+  .buttonOnes a {
+    padding: 14px 16px;
+    font-size: 13px;
+    text-align: center;
+    border-width: 2px;
+    border-radius: 20px;
+  }
+}

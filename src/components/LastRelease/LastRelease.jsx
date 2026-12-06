@@ -16,17 +16,13 @@ const LastRelease = () => {
         </div>
         <div className={style.showCase}>
           <Swiper
-            slidesPerView={3.2}
-            spaceBetween={30}
+            slidesPerView={1}
+            spaceBetween={20}
             pagination={{
               clickable: true,
             }}
             breakpoints={{
-              360:{
-                slidesPerView: 1,
-                spaceBetween: 20,
-              },
-              750:{
+              750: {
                 slidesPerView: 2,
                 spaceBetween: 20,
               },

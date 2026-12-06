@@ -97,3 +97,20 @@
 .cardImage:hover .imgFront {
   scale: 1.05;
 }
+
+/* ---------- small phones (<= 390px) ---------- */
+@media (max-width: 390px) {
+  .LastRelease .topTitle {
+    margin-top: 40px;
+    margin-left: 20px;
+    transform: translateY(24px);
+    font-size: 5vw;
+  }
+  .showCase {
+    margin: 40px auto;
+  }
+  .cardTitles {
+    gap: 12px;
+    font-size: 20px;
+  }
+}

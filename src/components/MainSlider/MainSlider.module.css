@@ -75,3 +75,19 @@ color: #DDD0C8;
   stroke-dasharray: 125.6;
   transform: rotate(-90deg);
 }
+
+/* ---------- small phones (<= 390px) ---------- */
+@media (max-width: 390px) {
+  .mySwiper {
+    height: 420px;
+  }
+  .SwiperSlide {
+    height: 380px;
+    border-radius: 20px;
+  }
+  .AutoplayProgress {
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}

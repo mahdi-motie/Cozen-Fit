@@ -113,7 +113,6 @@
   }
 }
 
-/* ---------- Phones: 2 columns, bigger tap targets ---------- */
 @media (max-width: 600px) {
   .cz-footer__bottom {
     justify-content: flex-start;
@@ -132,5 +131,21 @@
 
   .cz-footer__cta {
     padding: 13px 24px;
+  }
+}
+
+@media (max-width: 750px) {
+  .cz-footer {
+    padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (max-width: 390px) {
+  .cz-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .cz-footer__nav {
+    column-gap: 16px;
   }
 }
