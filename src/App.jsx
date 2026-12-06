@@ -27,12 +27,12 @@ const App = () => {
         {!loading && (
         )} */}
 
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <BrowserRouter basename="/Cozen-Fit">
         <Nav />
         <Routes>
           <Route path="/" element={<Home />} />
         </Routes>
-        <Footer/>
+        <Footer />
       </BrowserRouter>
     </>
   );
