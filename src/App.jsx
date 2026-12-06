@@ -5,6 +5,7 @@ import Nav from "./components/Nav/Nav";
 import Home from "./pages/Home";
 import { useEffect, useState } from "react";
 import Footer from "./components/Footer/Footer";
+import { base } from "framer-motion/client";
 
 const App = () => {
   const [loading, setLoading] = useState(true);
@@ -21,13 +22,14 @@ const App = () => {
       return false;
     }
   }
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, "");
   return (
     <>
       {/* <AnimatePresence>{loading && <LoadingScreen />}</AnimatePresence>
         {!loading && (
         )} */}
 
-      <BrowserRouter basename="/Cozen-Fit">
+      <BrowserRouter basename={basename}>
         <Nav />
         <Routes>
           <Route path="/" element={<Home />} />
